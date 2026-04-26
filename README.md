@@ -2,6 +2,18 @@
 
 Aplicação web para dividir contas entre amigos de forma simples, com cálculo automático e geração de cobrança via Pix.
 
+## ❗ Problema
+
+Muitas pessoas enfrentam dificuldades ao dividir despesas em grupo, como contas de restaurantes, viagens ou eventos, gerando dúvidas sobre quanto cada participante deve pagar. Além disso, a falta de organização nos pagamentos e o pouco acesso a ferramentas simples de controle financeiro podem causar atrasos, desentendimentos e dificultar o planejamento financeiro.
+
+---
+
+## 💡 Solução
+
+O **Racha Contas** foi desenvolvido para tornar a divisão de despesas mais simples, rápida e organizada. A plataforma permite calcular automaticamente o valor que cada pessoa deve pagar, gerar cobranças via Pix, acompanhar o histórico de gastos e oferecer recursos de educação financeira, ajudando os usuários a manterem maior controle sobre suas despesas e melhorarem sua organização financeira.
+
+---
+
 ## ⚙️ Funcionalidades do Racha Contas
 
 - ✂️ Divisão de Contas
@@ -66,14 +78,13 @@ Aplicação web para dividir contas entre amigos de forma simples, com cálculo 
 - CSS
 - JavaScript
 
-## ▶️ Como usar o site
+## ▶️ Instruções de Execução
 
-1. Baixe ou clone o projeto:
-git clone https://github.com/seu-usuario/rachaconta.git
-
-2. Abra a pasta do projeto.
-
-3. Abra o arquivo no navegador.
+1. Faça o download ou clone o repositório do projeto para sua máquina.
+2. Abra a pasta onde os arquivos do projeto estão armazenados.
+3. Localize o arquivo `index.html`.
+4. Abra o arquivo `index.html` em qualquer navegador web.
+5. Após abrir, o sistema estará pronto para uso, permitindo acessar as funcionalidades de divisão de contas, geração de Pix, dashboard financeiro e educação financeira.
 
 ---
 
@@ -119,3 +130,15 @@ git clone https://github.com/seu-usuario/rachaconta.git
 2. Informe suas despesas mensais.
 3. Defina a meta de economia desejada.
 4. Veja o cálculo da economia mensal e o tempo estimado para formar uma reserva.
+
+---
+
+## 👥 Integrantes
+
+* Luan Pablo Costa de Oliveira
+* Gabriel Sousa Teles
+* Matheus Farias Sarges
+* Miguel Paz Barroso
+* Tiago Salgado
+
+OBS: está faltando nomes, depois repassamos o restante
